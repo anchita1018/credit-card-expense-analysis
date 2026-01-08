@@ -21,7 +21,7 @@ The project demonstrates my ability to:
 ---
 
 ## 📂 Project Structure
-Credit_Card project/
+```Credit_Card project/
 │
 ├── cc_add.csv                     # Credit card transaction data
 ├── credit_card.csv                # Credit card details
@@ -33,7 +33,7 @@ Credit_Card project/
 ├── create_table_cust_detail.sql   # Customer table schema
 │
 ├── credit_card_expense_dashboard.pbix  # Power BI dashboard
-└── README.md
+└── README.md```
 
 ---
 
